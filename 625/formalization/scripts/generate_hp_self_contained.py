@@ -192,6 +192,45 @@ tails, and zero-hypothesis (`0`-binder) closures of both Phase Refinement and
 Main Theorem `(i)–(iv)` (`Erdos625HP.erdos625_phaseRefinement_unconditional`,
 `Erdos625HP.erdos625_mainTheorem_unconditional` in
 `Erdos625HP.UnconditionalSecondMomentAndMainTheorem`),
+oscillation-`1` concentration and `√(1/2 n log n)` fluctuations for `χ(G_n)` and
+`ζ(G_n)`, coupling-uniform moving-corridor Phase Refinement (`D_n^ph`
+Orlicz `ψ₂`, square-exponential, and `L^p` convergence), boundary-penalty `Ψ(δ)`
+continuity/positivity/strict decrease on `[0, x₀)`, and full-sequence individual
+`o(n / (log n)³)` laws with explicit gap cancellation (`Theorem 9.1(i)–(iii)`,
+`Erdos625HP.erdos625_individualLaws_unconditional` in
+`Erdos625HP.IndividualLawsAndMovingCorridor`),
+sharp `|a| + |b|` vertex-star oscillation (`n ≥ 3`), covariance bound
+`|Cov(χ, ζ)| ≤ (n - 1) / 4`, and general `(a, b) ≠ (0, 0)` Corollary 8.1 package,
+`C¹((0, 1))` strict convexity (`Ψ'' > 8`), `(0.00730, 0.00731)` endpoint bracket,
+and `4(x₀ - δ)² ≤ Ψ(δ) ≤ 35(x₀ - δ)²` quadratic bounds for `Ψ(δ)`, and joint 2D
+sub-Gaussian/Orlicz `ψ₂`/`[-T, T]²` CGF-MGF Theorem 9.1(i)–(iii) synthesis
+(`Erdos625HP.sharp_linearCombination_oscillation_and_cor81`,
+`Erdos625HP.boundaryPenaltyPsi_c1_convex_and_quadratic_bounds`,
+`Erdos625HP.erdos625_individualLaws_smooth_and_joint2D_unconditional` in
+`Erdos625HP.SmoothBoundaryAndJointLaws`),
+`C²((0, x₀)) \\ C²((0, 1))` regularity, critical curvature jump `κ₀ ∈ (43/5, 44/5)`
+at `x₀`, zero-phase logarithmic derivative singularity `κ_sing ∈ (22/25, 89/100)`,
+and `[43/10, 9] · (x₀ - δ)²` quadratic sandwich for `Ψ(δ)`, universal fourth-order
+`O(n (log log n)² / (log n)⁴)` `S_{≥ 1}` corridor-root expansion (`κ_st ∈ (2.60876, 2.60877)`),
+and explicit closed-form `o(n / (log n)³)` benchmarks `(r_*^χ(n), r_*^ζ(n))` with
+remainder-free `Y_n - 1/4 = X̃_n^χ - X̃_n^ζ` and complete joint 2D laws
+(`Erdos625HP.boundaryPenaltyPsi_c2_criticalCurvature_and_sharpBounds`,
+`Erdos625HP.explicit_fourthOrder_corridorRoot_and_benchmarks`,
+`Erdos625HP.erdos625_explicitIndividualLaws_and_criticalCurvature_unconditional` in
+`Erdos625HP.ExplicitAsymptoticsAndCriticalCurvature`),
+`C^∞` strict monotonicity, strict concavity (`A_7'' < -1/350`), exact endpoint formula
+`c_7 = (log 2)² / 4 · A_7(1 + δ_*) ∈ (8063/100000, 8064/100000)`, and `[0.08063, 0.08589]`
+Phase Refinement brackets, integer-crossing continuity repair `Υ_*(0) = Υ(1) = Υ_*(1)`,
+global period-`1` continuity, strict concavity, unique interior maximizer
+`δ_max ∈ (36/1250, 289/10000) ⊂ (0, x₀)` of `Υ_*`, `log log 2`-free base-`2` phase-function
+representation `Θ_*`, and five-term pure `(log_2 n, log_2 log_2 n)` polynomial benchmark
+`(r_poly^χ(n), r_poly^ζ(n))`, and sharpened `(3 / √10) < 1` joint 2D Orlicz `ψ₂` bounds,
+joint square-exponential and central `L^p` moments, and simultaneous 2D fluctuation law
+(`Erdos625HP.phaseGain7_smooth_strictAnti_strictConcave_and_sharpBounds`,
+`Erdos625HP.upsilonStar_periodic_continuous_strictConcave_and_base2Series`,
+`Erdos625HP.sharp_joint2D_orliczPsi2_and_simultaneous_fluctuations`,
+`Erdos625HP.erdos625_periodicPhase_base2Series_and_sharpJointLaws_unconditional` in
+`Erdos625HP.PeriodicPhaseConcavityAndSharpJointPsi2`),
 unconditional Section 4 cochromatic lower bound, concrete five-size corridor
 roots (`∃!`) and two-seed reduction
 (`Erdos625HP.concrete_twoSided_phase_and_uniform_gap_of_hp_seeds`),
