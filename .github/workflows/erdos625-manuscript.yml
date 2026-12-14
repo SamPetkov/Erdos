@@ -96,7 +96,29 @@ jobs:
               raise SystemExit(f"expected one Aristotle disclosure, found {count}")
           PY
           ! grep -nF '\input{' "$tex"
-          grep -qF '200/153' "$tex"
+          # Check the precise limit and all three appendices of the current paper.
+          python3 - "$tex" <<'PY'
+          import pathlib
+          import re
+          import sys
+
+          tex = pathlib.Path(sys.argv[1]).read_text(encoding="utf-8")
+          abstract = tex.split(r'\begin{abstract}', 1)[1].split(r'\end{abstract}', 1)[0]
+          main = tex.split(r'\begin{maintheorem}', 1)[1].split(r'\end{maintheorem}', 1)[0]
+          for statement, limit in [(abstract, r'\longrightarrow\frac14'), (main, r'\to1/4')]:
+              compact = ''.join(statement.split())
+              if limit not in compact or r'\chi(G_n)-\zeta(G_n)' not in compact:
+                  raise SystemExit("missing normalized gap limit")
+              if 'almostsurely' not in compact or 'L^p' not in compact:
+                  raise SystemExit("incomplete convergence claim")
+          if not tex.index(r'\section*{Acknowledgements') < tex.index(r'\bibliography{references}') < tex.index(r'\appendix'):
+              raise SystemExit("end matter out of order")
+          if len(re.findall(r'\\begin\{(?:maintheorem|lemma|theorem|proposition|corollary|gaptheorem|phasetheorem)\}', tex)) < 18:
+              raise SystemExit("incomplete theorem list")
+          for label in ('app:first-moment-estimates', 'app:phase-gain', 'app:common-classes'):
+              if r'\label{' + label + '}' not in tex.split(r'\appendix', 1)[1]:
+                  raise SystemExit(f"missing appendix {label}")
+          PY
           if grep -nEi \
             '(proof remains conditional|candidate preprint|design hole|missing proof|unfinished theorem|ANTIGRAVITY|COMPLETE_WITH_ERRORS|ErdosProofClosed)' \
             "$tex"; then
@@ -143,14 +165,19 @@ jobs:
             echo "page count differs: rebuilt ${rebuilt_pages}, committed ${committed_pages}"
             exit 1
           fi
-          test "$rebuilt_pages" -ge 40
+          # The current 11pt letter-paper build is 35 pages.
+          test "$rebuilt_pages" -ge 34
 
           pdftotext -layout main.pdf rebuilt.txt
           pdftotext -layout "$GITHUB_WORKSPACE/625/arxiv/main.pdf" committed.txt
           test "$(wc -w <rebuilt.txt)" -ge 20000
           test "$(wc -w <committed.txt)" -ge 20000
-          grep -qF '200/153' rebuilt.txt
-          grep -qF '200/153' committed.txt
+          for text in rebuilt.txt committed.txt; do
+            grep -qF 'Individual locations and asymptotic gap' "$text"
+            grep -qF 'Conjecture 19' "$text"
+            grep -qF 'Common whole classes' "$text"
+            grep -qF '31 August 2026' "$text"
+          done
 
           pdffonts main.pdf >fonts.txt
           awk '

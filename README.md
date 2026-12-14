@@ -9,10 +9,9 @@ Erdős problems.
 
 - [Problem 593](593/) -- the maintained `Erdos593` repository, linked here as
   a Git submodule.
-- [Problem 625](625/) -- a [manuscript](625/arxiv/main.pdf) giving a proposed
-  full-sequence quantitative resolution of the chromatic--cochromatic gap
-  problem for `G(n,1/2)`, with a [Lean 4 formalization](625/formalization/) of
-  the explicit uniform consequence and a one-file formal proof.
+- [Problem 625](625/) gives the [asymptotic chromatic–cochromatic gap](625/arxiv/main.pdf)
+  for the uniform random graph, with a [Lean proof of the limit](https://github.com/SamPetkov/Erdos/blob/449e0c45eeaf8b35273a827cc3c95a78333da214/625/formalization/Erdos625HPSelfContained.lean)
+  and the [earlier lower-bound formalization](625/formalization/).
 
 The canonical Problem 625 publication package is in [`625/arxiv/`](625/arxiv/).
 Problem 593 submission files remain in [`arxiv_preprints/`](arxiv_preprints/).

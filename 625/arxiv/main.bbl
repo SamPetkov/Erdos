@@ -14,21 +14,15 @@ Tudor Achim, Alex Best, Alberto Bietti, Kevin Der, Math{\"i}s F{\'e}d{\'e}rico,
   Alexander Meiburg, Martin Michelsen, Riley Patterson, Eric Rodriguez, Laura
   Scharff, Vikram Shanker, Vladmir Sicca, Hari Sowrirajan, Aidan Swope, Matyas
   Tamas, Vlad Tenev, Jonathan Thomm, Harold Williams, and Lawrence Wu.
-\newblock {Aristotle}: {IMO}-level automated theorem proving, 2025.
-\newblock URL \url{https://doi.org/10.48550/arXiv.2510.01346}.
-
-\bibitem[Bloom(2026)]{bloom-erdos625}
-Thomas~F. Bloom.
-\newblock Erd{\H{o}}s problem \#625.
-\newblock \url{https://www.erdosproblems.com/625}, 2026.
-\newblock Accessed 16 July 2026.
+\newblock {Aristotle}: {IMO}-level automated theorem proving.
+\newblock arXiv preprint, \url{https://doi.org/10.48550/arXiv.2510.01346},
+  2025.
 
 \bibitem[Bollob{\'{a}}s(1988)]{bollobas-1988}
 B{\'{e}}la Bollob{\'{a}}s.
 \newblock The chromatic number of random graphs.
 \newblock \emph{Combinatorica}, 8\penalty0 (1):\penalty0 49--55, 1988.
 \newblock \doi{10.1007/BF02122551}.
-\newblock URL \url{https://doi.org/10.1007/BF02122551}.
 
 \bibitem[Bollob{\'a}s and Erd{\H{o}}s(1976)]{bollobas-erdos-1976}
 B{\'e}la Bollob{\'a}s and Paul Erd{\H{o}}s.
@@ -36,7 +30,6 @@ B{\'e}la Bollob{\'a}s and Paul Erd{\H{o}}s.
 \newblock \emph{Mathematical Proceedings of the Cambridge Philosophical
   Society}, 80\penalty0 (3):\penalty0 419--427, 1976.
 \newblock \doi{10.1017/S0305004100053056}.
-\newblock URL \url{https://doi.org/10.1017/S0305004100053056}.
 
 \bibitem[Bollob{\'{a}}s and Thomason(1995)]{bollobas-thomason-1995}
 B{\'{e}}la Bollob{\'{a}}s and Andrew Thomason.
@@ -44,7 +37,6 @@ B{\'{e}}la Bollob{\'{a}}s and Andrew Thomason.
 \newblock \emph{Random Structures \& Algorithms}, 6\penalty0 (2--3):\penalty0
   353--356, 1995.
 \newblock \doi{10.1002/rsa.3240060222}.
-\newblock URL \url{https://doi.org/10.1002/rsa.3240060222}.
 
 \bibitem[Erd{\H{o}}s and Gimbel(1993)]{erdos-gimbel-1993}
 Paul Erd{\H{o}}s and John Gimbel.
@@ -53,7 +45,6 @@ Paul Erd{\H{o}}s and John Gimbel.
   \emph{Quo Vadis, Graph Theory?}, volume~55 of \emph{Annals of Discrete
   Mathematics}, pages 261--264. North-Holland/Elsevier, 1993.
 \newblock \doi{10.1016/S0167-5060(08)70393-5}.
-\newblock URL \url{https://doi.org/10.1016/S0167-5060(08)70393-5}.
 
 \bibitem[Gimbel(2016)]{gimbel-2016}
 John Gimbel.
@@ -63,7 +54,6 @@ John Gimbel.
   Books in Mathematics, pages 95--108. Springer, Cham, 2016.
 \newblock ISBN 978-3-319-31940-7.
 \newblock \doi{10.1007/978-3-319-31940-7_7}.
-\newblock URL \url{https://doi.org/10.1007/978-3-319-31940-7_7}.
 
 \bibitem[Grimmett and McDiarmid(1975)]{grimmett-mcdiarmid-1975}
 Geoffrey~R. Grimmett and Colin J.~H. McDiarmid.
@@ -71,7 +61,6 @@ Geoffrey~R. Grimmett and Colin J.~H. McDiarmid.
 \newblock \emph{Mathematical Proceedings of the Cambridge Philosophical
   Society}, 77\penalty0 (2):\penalty0 313--324, 1975.
 \newblock \doi{10.1017/S0305004100051124}.
-\newblock URL \url{https://doi.org/10.1017/S0305004100051124}.
 
 \bibitem[Heckel(2018)]{heckel-2018}
 Annika Heckel.
@@ -79,7 +68,13 @@ Annika Heckel.
 \newblock \emph{Random Structures \& Algorithms}, 53\penalty0 (1):\penalty0
   140--182, 2018.
 \newblock \doi{10.1002/rsa.20757}.
-\newblock URL \url{https://doi.org/10.1002/rsa.20757}.
+
+\bibitem[Heckel(2021)]{heckel-2021-nonconcentration}
+Annika Heckel.
+\newblock Non-concentration of the chromatic number of a random graph.
+\newblock \emph{Journal of the American Mathematical Society}, 34\penalty0
+  (1):\penalty0 245--260, 2021.
+\newblock \doi{10.1090/jams/957}.
 
 \bibitem[Heckel(2024)]{heckel-2024-question}
 Annika Heckel.
@@ -87,19 +82,26 @@ Annika Heckel.
 \newblock \emph{The Electronic Journal of Combinatorics}, 31\penalty0
   (4):\penalty0 P4.72, 2024.
 \newblock \doi{10.37236/13346}.
-\newblock URL \url{https://doi.org/10.37236/13346}.
 
 \bibitem[Heckel(2025)]{heckel-2025-difference}
 Annika Heckel.
 \newblock The difference between the chromatic and the cochromatic number of a
-  random graph, 2025.
-\newblock URL \url{https://arxiv.org/abs/2409.17614}.
-\newblock Version 2, revised 19 February 2025; first submitted in 2024.
+  random graph.
+\newblock arXiv preprint, \url{https://doi.org/10.48550/arXiv.2409.17614},
+  2025.
 
-\bibitem[Heckel and Panagiotou(2023)]{heckel-panagiotou-2023}
+\bibitem[Heckel and Panagiotou(2024)]{heckel-panagiotou-2023}
 Annika Heckel and Konstantinos Panagiotou.
-\newblock Colouring random graphs: Tame colourings, 2023.
-\newblock URL \url{https://arxiv.org/abs/2306.07253}.
+\newblock Colouring random graphs: Tame colourings.
+\newblock arXiv preprint, \url{https://doi.org/10.48550/arXiv.2306.07253},
+  2024.
+
+\bibitem[Heckel and Riordan(2023)]{heckel-riordan-2023}
+Annika Heckel and Oliver Riordan.
+\newblock How does the chromatic number of a random graph vary?
+\newblock \emph{Journal of the London Mathematical Society}, 108\penalty0
+  (5):\penalty0 1769--1815, 2023.
+\newblock \doi{10.1112/jlms.12794}.
 
 \bibitem[McDiarmid(1989)]{mcdiarmid-1989}
 Colin McDiarmid.
@@ -108,7 +110,6 @@ Colin McDiarmid.
   volume 141 of \emph{London Mathematical Society Lecture Note Series}, pages
   148--188. Cambridge University Press, 1989.
 \newblock \doi{10.1017/CBO9781107359949.008}.
-\newblock URL \url{https://doi.org/10.1017/CBO9781107359949.008}.
 
 \bibitem[McDiarmid(1990)]{mcdiarmid-1990}
 Colin McDiarmid.
@@ -116,7 +117,6 @@ Colin McDiarmid.
 \newblock \emph{Random Structures \& Algorithms}, 1\penalty0 (4):\penalty0
   435--442, 1990.
 \newblock \doi{10.1002/rsa.3240010404}.
-\newblock URL \url{https://doi.org/10.1002/rsa.3240010404}.
 
 \bibitem[McDiarmid(1998)]{mcdiarmid-1998}
 Colin McDiarmid.
@@ -126,8 +126,6 @@ Colin McDiarmid.
   Mathematics}, volume~16 of \emph{Algorithms and Combinatorics}, pages
   195--248. Springer, Berlin, Heidelberg, 1998.
 \newblock \doi{10.1007/978-3-662-12788-9_6}.
-\newblock URL \url{https://cgm.cs.mcgill.ca/~breed/conc/colin.pdf}.
-\newblock Theorem 3.1; author preprint, pp. 10--11.
 
 \bibitem[Panagiotou and Steger(2009)]{panagiotou-steger-2009}
 Konstantinos Panagiotou and Angelika Steger.
@@ -135,18 +133,18 @@ Konstantinos Panagiotou and Angelika Steger.
 \newblock \emph{Discrete Mathematics}, 309\penalty0 (10):\penalty0 3420--3423,
   2009.
 \newblock \doi{10.1016/j.disc.2008.09.019}.
-\newblock URL \url{https://doi.org/10.1016/j.disc.2008.09.019}.
 
 \bibitem[Petkov(2026)]{petkov-erdos625-lean}
 Samuil Petkov.
 \newblock {Erd{\H{o}}s Problem 625}: {Lean} 4 formalization and reproducibility
   record.
-\newblock Software companion at exact Git revisions, 2026.
-\newblock URL
-  \url{https://github.com/SamPetkov/Erdos/commit/31bbe00c529a996bdb61b880120d71240172d18f}.
-\newblock Formal source revision 824e4b609466d2e26b216a76ecf103184dac2663;
-  replay and archive revision 31bbe00c529a996bdb61b880120d71240172d18f; Lean
-  and Mathlib v4.31.0.
+\newblock
+  \href{https://github.com/SamPetkov/Erdos/commit/824e4b609466d2e26b216a76ecf103184dac2663}{Formal
+  proofs},
+  \href{https://github.com/SamPetkov/Erdos/commit/31bbe00c529a996bdb61b880120d71240172d18f}{replay
+  instructions} and
+  \href{https://github.com/SamPetkov/Erdos/blob/449e0c45eeaf8b35273a827cc3c95a78333da214/625/formalization/Erdos625HPSelfContained.lean}{standalone
+  source} for {Lean} and {Mathlib} 4.31.0, 2026.
 
 \bibitem[Scheinerman(1992)]{scheinerman-1992}
 Edward~R. Scheinerman.
@@ -154,13 +152,13 @@ Edward~R. Scheinerman.
 \newblock \emph{SIAM Journal on Discrete Mathematics}, 5\penalty0 (1):\penalty0
   74--80, 1992.
 \newblock \doi{10.1137/0405006}.
-\newblock URL \url{https://doi.org/10.1137/0405006}.
 
-\bibitem[Scott(2017)]{scott-2008-2017}
-Alex Scott.
-\newblock On the concentration of the chromatic number of random graphs, 2017.
-\newblock URL \url{https://arxiv.org/abs/0806.0178}.
-\newblock Version 2; first submitted in 2008.
+\bibitem[Serraj(2026)]{serraj-2026}
+Fay{\c{c}}al Serraj.
+\newblock {Erd{\H{o}}s Problem 625}: A proposed proof of the divergence of the
+  chromatic--cochromatic gap.
+\newblock Preprint, Zenodo, \url{https://doi.org/10.5281/zenodo.22671684},
+  2026.
 
 \bibitem[Steiner(2025)]{steiner-2024}
 Raphael Steiner.
@@ -168,14 +166,5 @@ Raphael Steiner.
 \newblock \emph{SIAM Journal on Discrete Mathematics}, 39\penalty0
   (4):\penalty0 2268--2274, 2025.
 \newblock \doi{10.1137/24M1715180}.
-\newblock URL \url{https://doi.org/10.1137/24M1715180}.
-\newblock Published online 17 November 2025; arXiv:2408.02400.
-
-\bibitem[Yu(2010)]{Yu2010RelativeLogConcavity}
-Yaming Yu.
-\newblock Relative log-concavity and a pair of triangle inequalities.
-\newblock \emph{Bernoulli}, 16\penalty0 (2):\penalty0 459--470, 2010.
-\newblock \doi{10.3150/09-BEJ216}.
-\newblock URL \url{https://doi.org/10.3150/09-BEJ216}.
 
 \end{thebibliography}
