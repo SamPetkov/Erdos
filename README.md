@@ -5,6 +5,20 @@
 This repository collects self-contained research dossiers on individual
 Erdős problems.
 
+<!-- mathematical-illustration -->
+## How many colors can you save by allowing cliques?
+
+Flip a fair coin independently for each pair of vertices to decide whether to join them. A coloring splits the vertices into groups with no edges inside. In a **cocoloring**, each group can also be a **clique**, with every possible edge. Three fixed groups of three vertices have nine internal pairs. Of their 512 equally likely edge patterns, one gives a coloring and eight give cocolorings.
+
+Erdős and Gimbel asked whether the saving in the *minimum* number of groups grows without bound with high probability. The difficulty is that the largest candidate groups can overlap. The [Problem 625 preprint](625/arxiv/main.pdf) shows that the cost of requiring disjoint groups cancels when subtracting the two estimates. On $n$ vertices, the saving is asymptotic to $n/(4(\log_2 n)^3)$ almost surely.
+
+![Three groups of three vertices switch between empty and complete, tracing all eight binary labels of a cube. Only 000 also gives an ordinary coloring.](docs/intuition/motion.gif)
+
+Each corner records one valid pattern for this fixed partition, with 0 for no edges and 1 for all three edges within a group.
+
+[Reproduce the animation](docs/intuition/make_motion.py)
+<!-- /mathematical-illustration -->
+
 ## Available dossiers
 
 - [Problem 593](593/) -- the maintained `Erdos593` repository, linked here as
