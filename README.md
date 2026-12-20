@@ -1,5 +1,8 @@
 # Erdős problem research
 
+- On Hexagon · [Erdős 625, chromatic and cochromatic numbers](https://hexagonmath.org/2611.00562v1) · [Companion repository](https://github.com/SamPetkov/Erdos625-formalization)
+- On Hexagon · [Erdős 593, obligatory triple systems](https://hexagonmath.org/2611.00563v1) · [Companion repository](https://github.com/SamPetkov/Erdos593-formalization)
+
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 This repository collects self-contained research dossiers on individual
